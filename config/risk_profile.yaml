@@ -1,0 +1,9 @@
+risk_management:
+  risk_per_trade: 0.02       # Risk 2% of account balance per trade
+  max_daily_loss: 0.05       # Stop trading if down 5% today
+  max_open_trades: 1         # Only 1 trade at a time
+  risk_reward_ratio: 1.5     # Target $1.50 profit for every $1.00 risk
+  
+stops:
+  use_dynamic_sl: true
+  default_sl_pips: 500        # <--- Change this to 500 or 1000 for Bitcoin!       # Backup Stop Loss

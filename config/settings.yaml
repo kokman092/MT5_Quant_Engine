@@ -1,0 +1,13 @@
+project_name: "MT5 Quant Engine"
+version: "1.0.0"
+
+trading:
+  symbol: "BTCUSD."       # Ensure dot is present if your broker needs it
+  timeframe: "H1"         # 1 Hour candles
+  magic_number: 999       # ID for this bot's trades
+  deviation: 20           # Max slippage allowed
+
+paths:
+  model: "models/production/rf_bot_v1.pkl"
+  scaler: "models/scaler.pkl"
+  data: "data/processed/"
